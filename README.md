@@ -14,24 +14,24 @@ x install aws-cli
 
 ## Code insight
 
-Total: **3,519,208** lines of code across **10235** files in the top 5 languages.
+Total: **3,775,526** lines of code across **10803** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 3,000,200 | 0 | 21 | 2752 |
-| Python | 314,200 | 29,985 | 46,515 | 1357 |
-| ReStructuredText | 187,726 | 0 | 40,915 | 5911 |
+| Json | 3,037,599 | 0 | 21 | 2771 |
+| Python | 531,420 | 51,023 | 74,951 | 1866 |
+| ReStructuredText | 188,981 | 0 | 41,368 | 5951 |
 | Xml | 13,698 | 0 | 16 | 204 |
 | Yaml | 1,536 | 38 | 42 | 11 |
 
 ## OpenSSF Scorecard
 
-Overall score: **5.4 / 10**
+Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 3/23 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2.0.0dev0`
-- **Last commit**: 2026-11-30
+- **Latest**: `2.43.0-credsd-preview`
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 17,391 · **Forks**: 4,782 · **Open issues**: 5,059 · **Contributors**: 388
+- **Stars**: 17,393 · **Forks**: 4,788 · **Open issues**: 5,061 · **Contributors**: 389
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 3902 · **Open PRs**: 273 · **Closed issues**: 4540 · **Open issues**: 519 · **Commits**: 18026
+- **Releases**: 2 · **Merged PRs**: 3906 · **Open PRs**: 274 · **Closed issues**: 4542 · **Open issues**: 519 · **Commits**: 18035
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 45 | 57 | 4 | 15 | 102 |
-| last60d | 2026-10-01 | 0 | 111 | 72 | 10 | 26 | 202 |
-| 90d | 2026-09-01 | 0 | 164 | 87 | 18 | 36 | 309 |
-| last180d | 2026-06-03 | 0 | 249 | 133 | 48 | 71 | 526 |
-| 360d | 2025-12-05 | 0 | 510 | 182 | 99 | 99 | 1042 |
-| last720d | 2024-12-10 | 0 | 876 | 219 | 270 | 127 | 2116 |
+| 30d | 2026-11-01 | 1 | 49 | 57 | 4 | 16 | 111 |
+| last60d | 2026-10-02 | 1 | 113 | 72 | 9 | 28 | 211 |
+| 90d | 2026-09-02 | 1 | 166 | 88 | 19 | 36 | 318 |
+| last180d | 2026-06-04 | 1 | 251 | 133 | 49 | 72 | 535 |
+| 360d | 2025-12-06 | 1 | 514 | 183 | 100 | 100 | 1051 |
+| last720d | 2024-12-11 | 1 | 879 | 220 | 270 | 127 | 2122 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for aws-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:51:12Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:37:27Z._
