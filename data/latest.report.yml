@@ -2,28 +2,28 @@ about:
   description: "Universal Command Line Interface for Amazon Web Services"
   license: NOASSERTION
   homepage: 
-  head: 87acc80
+  head: 8bcc298
   archived: false
   latestVersion: "2.43.0-credsd-preview"
   latestRelease: ""
   latestPrerelease: "2.43.0-credsd-preview"
-  collectedAt: 2026-12-01T18:36:19Z
+  collectedAt: 2026-12-02T23:57:07Z
 timeline:
   created: 2012-11-20
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-30
   lastRelease: 
   lastPrerelease: 2026-11-30
 popularity:
-  star: 17393
+  star: 17394
   watcher: 557
-  fork: 4788
+  fork: 4791
   release: 2
   contributor: 389
-  pullRequest: 5380
-  issue: 5061
+  pullRequest: 5415
+  issue: 5063
 language:
-  Python: 23764477
+  Python: 23776278
   Shell: 39199
   PowerShell: 20800
   TypeScript: 14252
@@ -32,81 +32,81 @@ language:
   Dockerfile: 1508
   Batchfile: 898
   Makefile: 867
-totalBytes: 23858528
+totalBytes: 23870329
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 1
-    mergedPR: 49
-    openPR: 57
+    mergedPR: 54
+    openPR: 83
     closedIssue: 4
-    openIssue: 16
-    commit: 111
+    openIssue: 18
+    commit: 115
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 1
-    mergedPR: 113
-    openPR: 72
+    mergedPR: 119
+    openPR: 99
     closedIssue: 9
-    openIssue: 28
-    commit: 211
+    openIssue: 30
+    commit: 215
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 1
-    mergedPR: 166
-    openPR: 88
+    mergedPR: 171
+    openPR: 115
     closedIssue: 19
-    openIssue: 36
-    commit: 318
+    openIssue: 38
+    commit: 322
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 1
-    mergedPR: 251
-    openPR: 133
-    closedIssue: 49
+    mergedPR: 255
+    openPR: 160
+    closedIssue: 48
     openIssue: 72
-    commit: 535
+    commit: 539
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 1
-    mergedPR: 514
-    openPR: 183
+    mergedPR: 519
+    openPR: 210
     closedIssue: 100
-    openIssue: 100
-    commit: 1051
+    openIssue: 102
+    commit: 1055
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 1
-    mergedPR: 879
-    openPR: 220
-    closedIssue: 270
-    openIssue: 127
+    mergedPR: 885
+    openPR: 247
+    closedIssue: 269
+    openIssue: 129
     commit: 2122
 total:
   release: 2
-  mergedPR: 3906
-  openPR: 274
+  mergedPR: 3912
+  openPR: 301
   closedIssue: 4542
-  openIssue: 519
-  commit: 18035
+  openIssue: 521
+  commit: 18039
 ---
 path: /home/runner/.x-repo/github.com/aws/aws-cli
-collectedAt: 2026-12-01T18:37:21Z
+collectedAt: 2026-12-02T23:59:11Z
 loc:
   Json:
-    code: 3037599
+    code: 3042917
     comments: 0
     blanks: 21
     files: 2771
   Python:
-    code: 531420
-    comments: 51023
-    blanks: 74951
+    code: 531714
+    comments: 51035
+    blanks: 74999
     files: 1866
   ReStructuredText:
-    code: 188981
+    code: 188988
     comments: 0
-    blanks: 41368
+    blanks: 41371
     files: 5951
   Xml:
     code: 13698
@@ -204,9 +204,9 @@ loc:
     blanks: 23
     files: 32
 total:
-  code: 3775994
-  comments: 55332
-  blanks: 117212
+  code: 3781613
+  comments: 55344
+  blanks: 117263
   files: 10873
 ---
 date: "2026-11-30"
