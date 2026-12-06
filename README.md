@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,400 · **Forks**: 4,795 · **Open issues**: 5,064 · **Contributors**: 390
+- **Stars**: 17,403 · **Forks**: 4,796 · **Open issues**: 5,064 · **Contributors**: 390
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 3926 · **Open PRs**: 332 · **Closed issues**: 4543 · **Open issues**: 521 · **Commits**: 18051
+- **Releases**: 2 · **Merged PRs**: 3927 · **Open PRs**: 330 · **Closed issues**: 4543 · **Open issues**: 521 · **Commits**: 18051
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 57 | 109 | 3 | 17 | 126 |
-| last60d | 2026-10-06 | 1 | 124 | 130 | 7 | 24 | 227 |
-| 90d | 2026-09-06 | 1 | 181 | 148 | 20 | 38 | 334 |
-| last180d | 2026-06-08 | 1 | 268 | 192 | 49 | 72 | 551 |
-| 360d | 2025-12-10 | 1 | 524 | 241 | 100 | 102 | 1067 |
-| last720d | 2024-12-15 | 1 | 898 | 278 | 269 | 129 | 2120 |
+| 30d | 2026-11-06 | 1 | 55 | 106 | 3 | 17 | 93 |
+| last60d | 2026-10-07 | 1 | 125 | 128 | 7 | 24 | 209 |
+| 90d | 2026-09-07 | 1 | 182 | 146 | 20 | 38 | 316 |
+| last180d | 2026-06-09 | 1 | 269 | 190 | 49 | 71 | 533 |
+| 360d | 2025-12-11 | 1 | 523 | 239 | 99 | 101 | 1049 |
+| last720d | 2024-12-16 | 1 | 895 | 276 | 268 | 129 | 2120 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for aws-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:11:57Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:59:10Z._
