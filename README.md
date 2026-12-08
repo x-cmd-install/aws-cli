@@ -14,13 +14,13 @@ x install aws-cli
 
 ## Code insight
 
-Total: **3,786,232** lines of code across **10808** files in the top 5 languages.
+Total: **3,792,310** lines of code across **10809** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 3,047,876 | 0 | 21 | 2776 |
-| Python | 531,822 | 51,043 | 75,007 | 1866 |
-| ReStructuredText | 189,008 | 0 | 41,374 | 5951 |
+| Json | 3,053,259 | 0 | 21 | 2776 |
+| Python | 532,501 | 51,089 | 75,088 | 1867 |
+| ReStructuredText | 189,024 | 0 | 41,377 | 5951 |
 | Xml | 13,698 | 0 | 16 | 204 |
 | Yaml | 1,536 | 38 | 42 | 11 |
 
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.43.0-credsd-preview`
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 17,403 · **Forks**: 4,796 · **Open issues**: 5,064 · **Contributors**: 390
+- **Stars**: 17,407 · **Forks**: 4,802 · **Open issues**: 5,066 · **Contributors**: 391
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 3927 · **Open PRs**: 330 · **Closed issues**: 4543 · **Open issues**: 521 · **Commits**: 18051
+- **Releases**: 2 · **Merged PRs**: 3933 · **Open PRs**: 338 · **Closed issues**: 4543 · **Open issues**: 523 · **Commits**: 18059
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 55 | 106 | 3 | 17 | 93 |
-| last60d | 2026-10-07 | 1 | 125 | 128 | 7 | 24 | 209 |
-| 90d | 2026-09-07 | 1 | 182 | 146 | 20 | 38 | 316 |
-| last180d | 2026-06-09 | 1 | 269 | 190 | 49 | 71 | 533 |
-| 360d | 2025-12-11 | 1 | 523 | 239 | 99 | 101 | 1049 |
-| last720d | 2024-12-16 | 1 | 895 | 276 | 268 | 129 | 2120 |
+| 30d | 2026-11-08 | 1 | 60 | 115 | 3 | 19 | 101 |
+| last60d | 2026-10-09 | 1 | 128 | 135 | 7 | 25 | 217 |
+| 90d | 2026-09-09 | 1 | 184 | 153 | 19 | 39 | 324 |
+| last180d | 2026-06-11 | 1 | 268 | 198 | 49 | 72 | 541 |
+| 360d | 2025-12-13 | 1 | 525 | 247 | 99 | 103 | 1057 |
+| last720d | 2024-12-18 | 1 | 900 | 283 | 267 | 129 | 2118 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for aws-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:59:10Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:38:21Z._
